@@ -1,16 +1,61 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Harsha Vardhan</h1>
+<h3 align="center">AI Engineer | Python Backend Developer | Cloud Enthusiast</h3>
 
-<!--
-**arshavardhan/arshavardhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/arshavardhan">
+    <img src="https://komarev.com/ghpvc/?username=arshavardhan&label=Profile%20Views&color=0e75b6&style=flat" />
+  </a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 🎓 Computer Science Graduate
+- 🐍 Python Backend Developer
+- 🤖 AI & Machine Learning Enthusiast
+- ☁️ Cloud Computing Learner
+- 📈 Building AI-powered applications
+
+---
+
+## 🛠️ Tech Stack
+
+Python • FastAPI • Flask • Django
+
+AWS • Docker • Git • GitHub
+
+Pandas • Scikit-Learn • Transformers
+
+MySQL • MongoDB • SQL
+
+---
+
+## 📌 Featured Projects
+
+### ☁️ NimbusFlow
+AI-powered Cloud Cost & Performance Optimizer
+
+### 📊 InsightIQ
+Automated Business Intelligence Pipeline
+
+### 📁 Cloud File Storage
+Google Drive-like Cloud Storage System
+
+### ♿ Visually Impaired Assistant
+Object Detection + OCR + Voice Assistant
+
+---
+
+## 📈 GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=arshavardhan&show_icons=true)
+
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=arshavardhan&layout=compact)
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: linkedin.com/in/harsha-vardhan-dumpa-862082233
+- Email: dumpaharsha2003@gmail.com
