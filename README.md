@@ -1,195 +1,142 @@
 <div align="center">
 
-# 🚀 Harsha Vardhan
+# Harsha Vardhan
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00C2FF&center=true&vCenter=true&width=800&lines=AI+Engineer;Python+Backend+Developer;Cloud+%26+Data+Enthusiast;Building+Intelligent+Systems;Always+Learning+Something+New" />
+### AI Engineer | Aspiring Forward Deployed Engineer
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=arshavardhan&label=Profile+Views&color=0e75b6&style=for-the-badge" />
-</p>
+Building AI-powered applications, reliable backends, and practical solutions to real-world problems.
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=AI+Engineering;Forward+Deployed+Engineering;Python+%26+Backend+Development;Building+Intelligent+Systems" />
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/harsha-vardhan-dumpa-862082233)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white)](https://github.com/arshavardhan)
+![Profile Views](https://komarev.com/ghpvc/?username=arshavardhan&label=Profile%20Views&color=58A6FF&style=flat)
 
 </div>
 
 ---
 
-## 💫 About Me
+## About Me
 
-```python
-class HarshaVardhan:
+I'm Harsha Vardhan, an AI and backend engineering enthusiast based in India.
 
-    def __init__(self):
-        self.role = "AI Engineer & Backend Developer"
-        self.location = "India"
-        self.languages = ["Python", "Java", "C", "SQL"]
-        self.interests = [
-            "Artificial Intelligence",
-            "Backend Development",
-            "Cloud Computing",
-            "Data Engineering"
-        ]
+I enjoy building end-to-end solutions that connect AI models, backend services, and cloud infrastructure.
 
-    def current_focus(self):
-        return [
-            "AI Agents",
-            "FastAPI",
-            "Cloud Optimization",
-            "Machine Learning",
-            "Open Source"
-        ]
-```
+- Building AI-powered applications and backend APIs
+- Exploring LLMs, AI agents, and RAG
+- Interested in deploying AI solutions for real-world business problems
+- Learning MLOps, cloud architecture, and system design
+- Open to AI Engineer, FDE, and Backend Engineer opportunities
 
 ---
 
-## ⚡ Tech Arsenal
+## Featured Projects
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,fastapi,flask,django,aws,docker,git,github,mysql,mongodb,linux,vscode,tensorflow,pytorch,bash" />
-</p>
+### Memory Leak Detector
 
----
+**Memory Monitoring & Performance Analysis**
 
-## 🚀 Featured Projects
+Exploring memory usage and identifying potential memory leaks in applications.
 
-<table>
-<tr>
-<td width="50%">
+- Memory usage monitoring
+- Leak detection and reporting
+- Performance analysis
 
-### ☁️ NimbusFlow
+### NimbusFlow
 
-AI-Powered Cloud Cost & Performance Optimizer
+**AI-Powered Cloud Cost Optimizer**
 
-✅ Cost Optimization
+An intelligent platform for analyzing cloud resource usage and optimizing costs.
 
-✅ Resource Forecasting
+- Cloud cost forecasting
+- Resource utilization analysis
+- Anomaly detection
+- Streamlit dashboard
 
-✅ Anomaly Detection
+### InsightIQ
 
-✅ Streamlit Dashboard
+**Automated Business Intelligence**
 
-</td>
+An AI-powered pipeline that transforms business data into actionable insights.
 
-<td width="50%">
+- Automated KPI generation
+- AI-generated insights
+- Interactive dashboards
+- PDF reports
 
-### 📊 InsightIQ
+### AI Visual Assistant
 
-Automated Business Intelligence Pipeline
+**Multimodal Accessibility Application**
 
-✅ KPI Generation
+An assistive application designed to support visually impaired users.
 
-✅ AI Insights
-
-✅ PDF Reports
-
-✅ Interactive Dashboards
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 📁 Cloud File Storage
-
-Google Drive Inspired Platform
-
-✅ File Uploads
-
-✅ Authentication
-
-✅ Cloud Integration
-
-✅ Secure Sharing
-
-</td>
-
-<td width="50%">
-
-### ♿ AI Assistant
-
-Visually Impaired Assistance System
-
-✅ Object Detection
-
-✅ OCR Recognition
-
-✅ Voice Assistant
-
-✅ Text-To-Speech
-
-</td>
-</tr>
-</table>
+- Object detection
+- Optical character recognition
+- Voice interaction
+- Text-to-speech
 
 ---
 
-## 📈 GitHub Analytics
+## Tech Stack
 
-<p align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=arshavardhan&show_icons=true&theme=tokyonight" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arshavardhan&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com?user=arshavardhan&theme=tokyonight" />
-</p>
-
----
-
-## 📊 Activity Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=arshavardhan&theme=tokyo-night" />
-</p>
-
----
-
-## 🏆 Achievements
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=arshavardhan&theme=tokyonight&row=1&column=7" />
-</p>
-
----
-
-## 🎯 Current Mission
-
-```yaml
-Learning:
-  - Advanced FastAPI
-  - AI Agents
-  - MLOps
-  - Cloud Architecture
-
-Building:
-  - AI Trading Systems
-  - Backend APIs
-  - Intelligent Automation Tools
-
-Goal:
-  - Become a world-class AI & Backend Engineer
-```
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-<a href="https://linkedin.com/in/harsha-vardhan-dumpa-862082233">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
-<a href="https://github.com/arshavardhan">
-<img src="https://skillicons.dev/icons?i=github" />
-</a>
-</p>
+| Area | Technologies |
+|------|-------------|
+| Languages | Python, Java, C, SQL |
+| AI & ML | PyTorch, TensorFlow, Machine Learning |
+| AI Applications | LLMs, RAG, AI Agents |
+| Backend | FastAPI, Flask, Django |
+| Cloud | AWS, Docker |
+| Databases | MySQL, MongoDB |
+| Tools | Git, GitHub, Linux, Streamlit |
 
 <div align="center">
 
-### 💡 Turning Data Into Intelligence & Ideas Into Products
+<img src="https://skillicons.dev/icons?i=python,java,c,fastapi,flask,django,aws,docker,git,github,mysql,mongodb,linux,pytorch,tensorflow&perline=8" />
+
+</div>
+
+---
+
+## Engineering Focus
+
+- **Applied AI** — LLM applications, agents, and intelligent workflows
+- **Backend Development** — REST APIs and service integration
+- **Cloud Deployment** — Containers and cloud infrastructure
+- **System Design** — Reliability, scalability, and performance
+- **Forward Deployment** — Understanding requirements and building working solutions
+
+---
+
+## Currently Learning
+
+- Advanced FastAPI
+- AI Agents and RAG
+- MLOps
+- Cloud Architecture
+- System Design
+
+---
+
+## GitHub Stats
+
+<div align="center">
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=arshavardhan&show_icons=true&theme=github_dark&hide_border=true" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arshavardhan&layout=compact&theme=github_dark&hide_border=true" />
+
+</div>
+
+---
+
+## Connect With Me
+
+- LinkedIn: [Harsha Vardhan](https://linkedin.com/in/harsha-vardhan-dumpa-862082233)
+- GitHub: [@arshavardhan](https://github.com/arshavardhan)
+
+<div align="center">
+
+**Building practical AI solutions, one project at a time.**
 
 </div>
