@@ -1,142 +1,58 @@
 <div align="center">
 
-# Harsha Vardhan
+<img src="./assets/hero.svg" width="100%" alt="Harsha Vardhan. AI Engineer, aspiring Forward Deployed Engineer." />
 
-### AI Engineer | Aspiring Forward Deployed Engineer
+<a href="https://linkedin.com/in/harsha-vardhan-dumpa-862082233"><img src="./assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>
+<a href="https://github.com/arshavardhan?tab=repositories"><img src="./assets/btn-repos.svg" height="46" alt="All repositories" /></a>
 
-Building AI-powered applications, reliable backends, and practical solutions to real-world problems.
+</div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=AI+Engineering;Forward+Deployed+Engineering;Python+%26+Backend+Development;Building+Intelligent+Systems" />
+I'm an AI and backend engineer based in India. I like the whole job: finding the real problem, building the model and the API around it, and getting it running in the cloud.
+
+<img src="./assets/glance.svg" width="100%" alt="Looking for AI Engineer, FDE and backend roles. Building an LLM that finds memory leaks. Main tools: Python, PyTorch, FastAPI, Docker. Based in India." />
+
+## Projects
+
+<img src="./assets/memory-leak.svg" width="100%" alt="Memory Leak Detector, in progress. Finds leaks with an LLM we train ourselves." />
+
+Memory leaks build up quietly and are slow to track down by hand. We're training our own language model for the job instead of calling a third-party LLM. It monitors how an application uses memory, reports likely leaks and shows the effect on performance.
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/harsha-vardhan-dumpa-862082233)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white)](https://github.com/arshavardhan)
-![Profile Views](https://komarev.com/ghpvc/?username=arshavardhan&label=Profile%20Views&color=58A6FF&style=flat)
+<a href="https://github.com/arshavardhan/NimbusFlow"><img src="./assets/nimbusflow.svg" width="100%" alt="NimbusFlow. Spots cloud cost problems early." /></a>
 
-</div>
+<img src="./assets/nimbusflow-flow.svg" width="100%" alt="Load cost and usage, detect with Isolation Forest, forecast with Prophet, advise with scaling rules, show in Streamlit." />
 
----
+Forecasts the next 24 hours of cloud cost with Prophet, flags unusual spending with an Isolation Forest model, and suggests when to scale up, scale down or stop idle instances. Everything appears in one Streamlit dashboard.
 
-## About Me
+**[View NimbusFlow](https://github.com/arshavardhan/NimbusFlow)** &nbsp; Python, Prophet, scikit-learn, Streamlit, Plotly
 
-I'm Harsha Vardhan, an AI and backend engineering enthusiast based in India.
+<br/>
 
-I enjoy building end-to-end solutions that connect AI models, backend services, and cloud infrastructure.
+<a href="https://github.com/arshavardhan/InsightIQ"><img src="./assets/insightiq.svg" width="100%" alt="InsightIQ. Drop in a spreadsheet, get back a finished report." /></a>
 
-- Building AI-powered applications and backend APIs
-- Exploring LLMs, AI agents, and RAG
-- Interested in deploying AI solutions for real-world business problems
-- Learning MLOps, cloud architecture, and system design
-- Open to AI Engineer, FDE, and Backend Engineer opportunities
+<img src="./assets/insightiq-flow.svg" width="100%" alt="Upload CSV or Excel, clean with Pandas, measure KPIs and charts, explain with Flan-T5, export a PDF report." />
 
----
+Takes a CSV or Excel file, cleans it, calculates key metrics and builds interactive charts. Flan-T5, a language model that runs locally, writes the summary, and the result exports as a PDF.
 
-## Featured Projects
+**[View InsightIQ](https://github.com/arshavardhan/InsightIQ)** &nbsp; Python, Flan-T5, Transformers, Pandas, Streamlit, Plotly
 
-### Memory Leak Detector
+## Short on time? Read these files
 
-**Memory Monitoring & Performance Analysis**
+- **Using an LLM:** [prompting Flan-T5 to explain a dataset](https://github.com/arshavardhan/InsightIQ/blob/main/core/ai_summarizer.py)
+- **Pipeline design:** [running cleaning, metrics, charts and reporting in order](https://github.com/arshavardhan/InsightIQ/blob/main/core/pipeline_manager.py)
+- **Forecasting:** [predicting cloud cost with Prophet](https://github.com/arshavardhan/NimbusFlow/blob/main/ml/forecast.py)
+- **Anomaly detection:** [scoring unusual rows with Isolation Forest](https://github.com/arshavardhan/InsightIQ/blob/main/core/anomaly_detector.py)
+- **Clustering:** [grouping data with PCA and K-means](https://github.com/arshavardhan/InsightIQ/blob/main/core/clustering.py)
 
-Exploring memory usage and identifying potential memory leaks in applications.
+## How I work
 
-- Memory usage monitoring
-- Leak detection and reporting
-- Performance analysis
+<img src="./assets/approach.svg" width="100%" alt="Understand the real problem. Build the model and the API around it. Deploy in containers on the cloud. Improve from how people really use it." />
 
-### NimbusFlow
+## Tech stack
 
-**AI-Powered Cloud Cost Optimizer**
+<img src="./assets/stack.svg" width="100%" alt="Python, Java, C, SQL, PyTorch, TensorFlow, FastAPI, Flask, Django, AWS, Docker, MySQL, MongoDB, Linux, Git, GitHub, LLMs, RAG, AI agents, machine learning, REST APIs, Streamlit, Pandas, scikit-learn, Prophet, Plotly, Flan-T5" />
 
-An intelligent platform for analyzing cloud resource usage and optimizing costs.
+<br/><br/>
 
-- Cloud cost forecasting
-- Resource utilization analysis
-- Anomaly detection
-- Streamlit dashboard
-
-### InsightIQ
-
-**Automated Business Intelligence**
-
-An AI-powered pipeline that transforms business data into actionable insights.
-
-- Automated KPI generation
-- AI-generated insights
-- Interactive dashboards
-- PDF reports
-
-### AI Visual Assistant
-
-**Multimodal Accessibility Application**
-
-An assistive application designed to support visually impaired users.
-
-- Object detection
-- Optical character recognition
-- Voice interaction
-- Text-to-speech
-
----
-
-## Tech Stack
-
-| Area | Technologies |
-|------|-------------|
-| Languages | Python, Java, C, SQL |
-| AI & ML | PyTorch, TensorFlow, Machine Learning |
-| AI Applications | LLMs, RAG, AI Agents |
-| Backend | FastAPI, Flask, Django |
-| Cloud | AWS, Docker |
-| Databases | MySQL, MongoDB |
-| Tools | Git, GitHub, Linux, Streamlit |
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,c,fastapi,flask,django,aws,docker,git,github,mysql,mongodb,linux,pytorch,tensorflow&perline=8" />
-
-</div>
-
----
-
-## Engineering Focus
-
-- **Applied AI** — LLM applications, agents, and intelligent workflows
-- **Backend Development** — REST APIs and service integration
-- **Cloud Deployment** — Containers and cloud infrastructure
-- **System Design** — Reliability, scalability, and performance
-- **Forward Deployment** — Understanding requirements and building working solutions
-
----
-
-## Currently Learning
-
-- Advanced FastAPI
-- AI Agents and RAG
-- MLOps
-- Cloud Architecture
-- System Design
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=arshavardhan&show_icons=true&theme=github_dark&hide_border=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arshavardhan&layout=compact&theme=github_dark&hide_border=true" />
-
-</div>
-
----
-
-## Connect With Me
-
-- LinkedIn: [Harsha Vardhan](https://linkedin.com/in/harsha-vardhan-dumpa-862082233)
-- GitHub: [@arshavardhan](https://github.com/arshavardhan)
-
-<div align="center">
-
-**Building practical AI solutions, one project at a time.**
-
-</div>
+<a href="https://linkedin.com/in/harsha-vardhan-dumpa-862082233"><img src="./assets/contact.svg" width="100%" alt="Let's build. Got a problem worth solving? Message me on LinkedIn." /></a>
